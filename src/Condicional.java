@@ -12,7 +12,7 @@ public class Condicional {
             System.out.println("filme retro que vale a pena assistir");
         }
 
-        if(incluidoNoPlano && tipoPlano.equals("plus")){
+        if(incluidoNoPlano && tipoPlano.equals("plusgit ")){
             System.out.println("Filme liberado");
         }else{
             System.out.println("Deve pagar locaçao");
